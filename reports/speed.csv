@@ -1,0 +1,7 @@
+endpoint,median_ms,p95_ms,max_ms,meets_1s_target
+search (MongoDB + PostgreSQL),64.8,98.7,120.3,True
+search with filters,62.0,93.4,95.5,True
+topic-stats (MongoDB + PostgreSQL),371.9,1270.0,1305.8,False
+top-authors (MongoDB + Neo4j),413.6,1286.6,1290.6,False
+collaborators (Neo4j),2.0,2.3,2.5,True
+paper detail (PostgreSQL + MongoDB),2.2,2.3,2.4,True

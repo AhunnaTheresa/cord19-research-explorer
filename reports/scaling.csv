@@ -1,0 +1,5 @@
+step,sample_seconds,full_size_minutes_one_machine,full_size_minutes_5_node_cluster
+03_spark_transform,44.8,37.2,7.4
+04_load_postgres,9.4,7.8,
+05_load_mongodb,3.5,2.9,
+06_load_neo4j,17.1,14.2,

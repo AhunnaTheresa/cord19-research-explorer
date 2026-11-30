@@ -1,0 +1,15 @@
+# Python 3.11. Install with:  pip install -r requirements.txt
+pyspark==3.5.3          # needs Java 17
+pandas==2.2.3
+numpy==1.26.4
+pyarrow==17.0.0
+matplotlib>=3.8
+python-dotenv>=1.0
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+pymongo>=4.6
+neo4j>=5.20
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.33
+requests>=2.31

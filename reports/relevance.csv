@@ -1,0 +1,11 @@
+,precision@10
+hydroxychloroquine,0.9
+remdesivir,1.0
+long covid,0.3
+mRNA vaccine efficacy,0.6
+asymptomatic transmission,0.3
+mask effectiveness,0.1
+ACE2 receptor,0.7
+MIS-C children,0.6
+ventilator outcomes ICU,0.5
+vaccine hesitancy,0.3

@@ -1,0 +1,101 @@
+query,rank,cord_uid,title,relevant
+hydroxychloroquine,1,qq5x845z,Interaction of Hydroxychloroquine with Pharmacokinetically Important Drug Transporters,1
+hydroxychloroquine,2,qoinntar,Lopinavir-ritonavir versus hydroxychloroquine for viral clearance and clinical improvement in patients with mild to moderate coronavirus disease 2019,1
+hydroxychloroquine,3,yxrauqkk,Pharmacology of Chloroquine and Hydroxychloroquine,1
+hydroxychloroquine,4,pdvqdgsw,Chloroquine and hydroxychloroquine in the management of COVID-19: much kerfuffle but little evidence,1
+hydroxychloroquine,5,las80vpw,A Trial of Favipiravir and Hydroxychloroquine combination in Adults Hospitalized with moderate and severe Covid-19: A structured summary of a study protocol for a randomised controlled trial,1
+hydroxychloroquine,6,7lho7hwb,Potential harm caused by physicians' a-priori beliefs in the clinical effectiveness of hydroxychloroquine and its impact on clinical and economic outcome – A simulation approach,1
+hydroxychloroquine,7,d6w1mphv,QT interval evaluation associated with the use of hydroxychloroquine with combined use of azithromycin among hospitalised children positive for coronavirus disease 2019,1
+hydroxychloroquine,8,ne42raez,A Case of Breakthrough COVID-19 during Hydroxychloroquine Maintenance,1
+hydroxychloroquine,9,6bmmes61,Cardiac Complications Attributed to Hydroxychloroquine: A systematic review of the Literature Pre-COVID-19,1
+hydroxychloroquine,10,dph07lzj,The anti‐scientists bias: The role of feelings about scientists in COVID‐19 attitudes and behaviors,0
+remdesivir,1,7jqtegir,Development of Remdesivir as a Dry Powder for Inhalation by Thin Film Freezing,1
+remdesivir,2,myeiu66g,Molecular Docking Reveals Ivermectin and Remdesivir as Potential Repurposed Drugs Against SARS-CoV-2,1
+remdesivir,3,jhtkwr99,Therapeutic interventions of remdesivir in diabetic and nondiabetic COVID‐19 patients: A prospective observational study conducted on Pakistani population,1
+remdesivir,4,3eqrsk81,Cost-effectiveness of remdesivir and dexamethasone for COVID-19 treatment in South Africa,1
+remdesivir,5,grjm79zd,The impact of obesity and dyslipidemia on Remdesivir effectiveness in hospitalized patients with SARS-CoV-2-related pneumonia: an observational study,1
+remdesivir,6,xopefz0o,Chemical Synthesis of the Anti‐COVID‐19 Drug Remdesivir,1
+remdesivir,7,ey4uwlq8,Remdesivir for the treatment of COVID-19: a living systematic review,1
+remdesivir,8,j9i44dij,Safety and sagacious use of remdesivir: Paramount focus on contemporary perspectives,1
+remdesivir,9,eap7luy6,The efficacy of remdesivir in coronavirus disease 2019 (COVID-19): A systematic review,1
+remdesivir,10,5s4zz1vp,Physiologically-Based Pharmacokinetic Modeling of Remdesivir and Its Metabolites to Support Dose Selection for the Treatment of Pediatric Patients With COVID-19,1
+long covid,1,1l9xmh9b,COVID-19 Modeling: A Review,0
+long covid,2,rz4r5sj7,Abstracts for the 29th Annual Meeting of the Japan Neuroscience Society (Neuroscience2006),0
+long covid,3,h0spcvjl,Investigation of Long COVID Prevalence and Its Relationship to Epstein-Barr Virus Reactivation,1
+long covid,4,7gbpwsk4,Kognitive Störungen und Schlafstörungen bei Long-COVID,1
+long covid,5,mgu20sc0,"European Society of Cardiology guidance for the diagnosis and management of cardiovascular disease during the COVID-19 pandemic: part 1—epidemiology, pathophysiology, and diagnosis",0
+long covid,6,qxkibip3,Metaheuristics based COVID-19 detection using medical images: A review,0
+long covid,7,fu8a49hl,Artificial Intelligence (AI) and Big Data for Coronavirus (COVID-19) Pandemic: A Survey on the State-of-the-Arts,0
+long covid,8,z4a09ghn,The Health Behaviour of German Outpatient Caregivers in Relation to the COVID-19 Pandemic: A Mixed-Methods Study,0
+long covid,9,2b93psj1,"COVID-19: Gastrointestinal manifestations, liver injury and recommendations",0
+long covid,10,vbwup3cc,Burnout and long COVID among the UK nephrology workforce: results from a national survey investigating the impact of COVID-19 on working lives,1
+mRNA vaccine efficacy,1,qqh8h4cj,Self-assembled mRNA vaccines,1
+mRNA vaccine efficacy,2,loyfru3h,"Comparing COVID-19 vaccines for their characteristics, efficacy and effectiveness against SARS-CoV-2 and variants of concern: A narrative review",1
+mRNA vaccine efficacy,3,33kybfb5,AGA abstracts T1786–W1189,0
+mRNA vaccine efficacy,4,qb8zdr21,"mRNA Therapeutic Modalities Design, Formulation and Manufacturing under Pharma 4.0 Principles",0
+mRNA vaccine efficacy,5,2r9uyomo,Estimation of vaccine efficacy for variants that emerge after the placebo group is vaccinated,1
+mRNA vaccine efficacy,6,rz4r5sj7,Abstracts for the 29th Annual Meeting of the Japan Neuroscience Society (Neuroscience2006),0
+mRNA vaccine efficacy,7,i7rgnk29,Subtle immunological differences in mRNA-1273 and BNT162b2 COVID-19 vaccine induced Fc-functional profiles,1
+mRNA vaccine efficacy,8,ylrr4lxp,Vaccine and vaccination as a part of human life: In view of COVID‐19,1
+mRNA vaccine efficacy,9,2zdjev07,Effect of Information about COVID-19 Vaccine Effectiveness and Side Effects on Behavioural Intentions: Two Online Experiments,1
+mRNA vaccine efficacy,10,csbbsnqs,Rational preparation and application of a mRNA delivery system with cytidinyl/cationic lipid,0
+asymptomatic transmission,1,rz4r5sj7,Abstracts for the 29th Annual Meeting of the Japan Neuroscience Society (Neuroscience2006),0
+asymptomatic transmission,2,1l9xmh9b,COVID-19 Modeling: A Review,0
+asymptomatic transmission,3,yv9zv5u4,Inference of R (0) and Transmission Heterogeneity from the Size Distribution of Stuttering Chains,0
+asymptomatic transmission,4,wts5o09v,"Exit strategies: optimising feasible surveillance for detection, elimination, and ongoing prevention of COVID-19 community transmission",1
+asymptomatic transmission,5,wawui0fd,4 Communicable Diseases,0
+asymptomatic transmission,6,vcr4zv48,Opinion of the Scientific Panel on Animal Health and Welfare (AHAW) on a request from the Commission related with animal health and welfare risks associated with the import of wild birds other than poultry into the European Union,0
+asymptomatic transmission,7,kjx6cvzh,"Relative transmissibility of shigellosis among male and female individuals: a modeling study in Hubei Province, China",0
+asymptomatic transmission,8,mu0qo8y4,Ratio of asymptomatic COVID-19 cases among ascertained SARS-CoV-2 infections in different regions and population groups in 2020: a systematic review and meta-analysis including 130 123 infections from 241 studies,1
+asymptomatic transmission,9,60sfv60p,Environmental factors involved in SARS-CoV-2 transmission: effect and role of indoor environmental quality in the strategy for COVID-19 infection control,0
+asymptomatic transmission,10,itpmyrcg,Combined epidemiological and genomic analysis of nosocomial SARS-CoV-2 infection early in the pandemic and the role of unidentified cases in transmission,1
+mask effectiveness,1,rz4r5sj7,Abstracts for the 29th Annual Meeting of the Japan Neuroscience Society (Neuroscience2006),0
+mask effectiveness,2,33kybfb5,AGA abstracts T1786–W1189,0
+mask effectiveness,3,3rqnu5bu,"38th International Symposium on Intensive Care and Emergency Medicine: Brussels, Belgium. 20-23 March 2018",0
+mask effectiveness,4,nlm91pge,The effectiveness of internal control and innovation performance: An intermediary effect based on corporate social responsibility,0
+mask effectiveness,5,ymoghee6,The effect of facial occlusion on facial impressions of trustworthiness and dominance,0
+mask effectiveness,6,riwfsbsp,Face mask detection and classification via deep transfer learning,0
+mask effectiveness,7,2zdjev07,Effect of Information about COVID-19 Vaccine Effectiveness and Side Effects on Behavioural Intentions: Two Online Experiments,0
+mask effectiveness,8,fim1ceko,Review of economic evaluations of mask and respirator use for protection against respiratory infection transmission,1
+mask effectiveness,9,8cj6q5zd,Generation of environmental persistent free radicals (EPFRs) enhances ecotoxicological effects of the disposable face mask waste with the COVID-19 pandemic(),0
+mask effectiveness,10,harnzkuy,Voluntary adoption of social welfare-enhancing behavior: Mask-wearing in Spain during the COVID-19 outbreak,0
+ACE2 receptor,1,rz4r5sj7,Abstracts for the 29th Annual Meeting of the Japan Neuroscience Society (Neuroscience2006),0
+ACE2 receptor,2,33kybfb5,AGA abstracts T1786–W1189,0
+ACE2 receptor,3,q5x3bask,Cigarette smoke exposure and inflammatory signaling increase the expression of the SARS-CoV-2 receptor ACE2 in the respiratory tract,1
+ACE2 receptor,4,e8453xqw,LRRC15 is an inhibitory receptor blocking SARS-CoV-2 spike-mediated entry in trans,1
+ACE2 receptor,5,8wsc49yt,Protective role of ACE2 and its downregulation in SARS-CoV-2 infection leading to Macrophage Activation Syndrome: Therapeutic implications,1
+ACE2 receptor,6,vl74swy8,Variants in ACE2; potential influences on virus infection and COVID-19 severity,1
+ACE2 receptor,7,w2dmn3fd,Molecular basis for higher affinity of SARS‐CoV‐2 spike RBD for human ACE2 receptor,1
+ACE2 receptor,8,07lqmoj5,Antibody neutralization of SARS-CoV-2 through ACE2 receptor mimicry,1
+ACE2 receptor,9,2tbs1qz9,Quantifying the adhesive strength between the SARS-CoV-2 S-proteins and human receptor and its effect in therapeutics,1
+ACE2 receptor,10,uyxldpjf,"SARS-CoV-2 and Emerging Variants: Unmasking Structure, Function, Infection, and Immune Escape Mechanisms",0
+MIS-C children,1,rz4r5sj7,Abstracts for the 29th Annual Meeting of the Japan Neuroscience Society (Neuroscience2006),0
+MIS-C children,2,f1v6dp50,Autoantibodies Against Proteins Previously Associated With Autoimmunity in Adult and Pediatric Patients With COVID-19 and Children With MIS-C,1
+MIS-C children,3,33kybfb5,AGA abstracts T1786–W1189,0
+MIS-C children,4,1zf55e4h,Treatment of MIS-C in Children and Adolescents,1
+MIS-C children,5,xt25u5ah,Oral manifestations of multisystemic inflammatory syndrome in children (MIS‐C) and Kawasaki disease associated to COVID‐19: A systematic review,1
+MIS-C children,6,u4yxx4ln,Mortality and clinical characteristics of multisystem inflammatory syndrome in children (MIS-C) associated with covid-19 in critically ill patients: an observational multicenter study (MISCO study),1
+MIS-C children,7,pdreia73,A poor and delayed anti-SARS-CoV2 IgG response is associated to severe COVID-19 in children,0
+MIS-C children,8,1m8wmvl3,Exploring synthetic and therapeutic prospects of new thiazoline derivatives as aldose reductase (ALR2) inhibitors,0
+MIS-C children,9,5ahh4g13,Management of Multisystem Inflammatory Syndrome in Children Associated with COVID-19 Infection,1
+MIS-C children,10,8junj93v,Multisystem inflammatory syndrome in children during the coronavirus disease pandemic of 2019: a review of clinical features and acute phase management,1
+ventilator outcomes ICU,1,3rqnu5bu,"38th International Symposium on Intensive Care and Emergency Medicine: Brussels, Belgium. 20-23 March 2018",0
+ventilator outcomes ICU,2,w81ysjf9,"40th International Symposium on Intensive Care & Emergency Medicine: Brussels, Belgium. 24-27 March 2020",0
+ventilator outcomes ICU,3,ipbrg5di,41st International Symposium on Intensive Care and Emergency Medicine,0
+ventilator outcomes ICU,4,5d14h00w,"Healthcare Resource Utilization of Ceftolozane/Tazobactam Versus Meropenem for Ventilated Nosocomial Pneumonia from the Randomized, Controlled, Double-Blind ASPECT-NP Trial",1
+ventilator outcomes ICU,5,xoal3wtc,Clinical characteristics and outcomes of critically ill mechanically ventilated COVID-19 patients receiving interleukin-6 receptor antagonists and corticosteroid therapy: a preliminary report from a multinational registry,1
+ventilator outcomes ICU,6,kzqb91lq,Nutritional parameters and outcomes in patients admitted to intensive care with COVID-19: a retrospective single-centre service evaluation,1
+ventilator outcomes ICU,7,loa2vxwr,Age differences in the association of comorbid burden with adverse outcomes in SARS-CoV-2,0
+ventilator outcomes ICU,8,n5nzbazu,"Characteristics and outcomes of patients with COVID-19 admitted to the ICU in a university hospital in São Paulo, Brazil - study protocol",1
+ventilator outcomes ICU,9,6jnrvkjq,Impact of Race and Socioeconomic Status on Outcomes in Patients Hospitalized with COVID-19,0
+ventilator outcomes ICU,10,aazxb4z6,Pattern of anticoagulation prescription for patients with Covid-19 Acute Respiratory Distress Syndrome admitted to ICU. Does it impact outcome?,1
+vaccine hesitancy,1,k33cdice,Willingness to Be Vaccinated against COVID-19 in Spain before the Start of Vaccination: A Cross-Sectional Study,1
+vaccine hesitancy,2,5la6algs,COVID-19 Vaccine Hesitancy among the Younger Generation in Japan,1
+vaccine hesitancy,3,ylrr4lxp,Vaccine and vaccination as a part of human life: In view of COVID‐19,0
+vaccine hesitancy,4,sgy2wh8m,"Intranasal and oral vaccination with protein-based antigens: advantages, challenges and formulation strategies",0
+vaccine hesitancy,5,e9p6wxnn,"Mobile Apps Prioritizing Privacy, Efficiency and Equity: A Decentralized Approach to COVID-19 Vaccination Coordination",0
+vaccine hesitancy,6,vu9cnfxq,"Animal testing for vaccines. Implementing replacement, reduction and refinement: challenges and priorities",0
+vaccine hesitancy,7,e9306xae,Recommendations on vaccination for Latin American small animal practitioners: a report of the WSAVA Vaccination Guidelines Group,0
+vaccine hesitancy,8,2q8knkt2,Disparities in H1N1 Vaccination Rates: a Systematic Review and Evidence Synthesis to Inform COVID-19 Vaccination Efforts,0
+vaccine hesitancy,9,avqr876i,Current advances and challenges in COVID-19 vaccine development: from conventional vaccines to next-generation vaccine platforms,0
+vaccine hesitancy,10,ghw1ciqm,An Informed Approach to Vaccine Hesitancy and Uptake in Children,1

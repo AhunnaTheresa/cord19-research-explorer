@@ -1,0 +1,16 @@
+# Never share passwords or generated data
+.env
+data/
+reports/api.log
+__pycache__/
+.ipynb_checkpoints/
+*.parquet
+
+# Local datasets and database backups
+backups/
+camila-clean-tables.zip
+
+# Temporary and generated files
+*.bak
+*.pyc
+.DS_Store

@@ -1,0 +1,15 @@
+,before
+Rows,21171.0
+Unique papers (cord_uid),19417.0
+Duplicate rows,1754.0
+Title filled (%),99.96
+Abstract filled (%),77.39
+Publish date filled (%),99.83
+Year-only dates (%),50.91
+Journal filled (%),91.95
+DOI filled (%),62.24
+DOI valid when present (%),100.0
+Authors filled (%),97.26
+License unknown (%),56.93
+Journal name variants,8333.0
+Has full text (%),36.84

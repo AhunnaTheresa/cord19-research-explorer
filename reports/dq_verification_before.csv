@@ -1,0 +1,10 @@
+,independent recount,profile (2.1),agree
+Rows,21171.0,21171.0,True
+Unique papers (cord_uid),19417.0,19417.0,True
+Duplicate rows,1754.0,1754.0,True
+Journal name variants,8333.0,8333.0,True
+Title filled (%),99.96,99.96,True
+Abstract filled (%),77.39,77.39,True
+License unknown (%),56.93,56.93,True
+Publish date filled (%),99.83,99.83,True
+Year-only dates (%),50.91,50.91,True

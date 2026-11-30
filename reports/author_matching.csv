@@ -1,0 +1,11 @@
+,value
+Author mentions,106893
+Distinct raw name strings,99328
+"Authors, simple rule (last name + first initial)",76232
+"Authors, our rule",93760
+Simple-rule groups that mix different people,5782
+Distinct full names inside those groups,21640
+Initial-only mentions merged into one full name,2751
+Initial-only mentions kept separate (ambiguous),2824
+Initial-only mentions with no full-name match,12628
+Paper-author links,106839

@@ -13,7 +13,7 @@ import streamlit as st
 from dotenv import load_dotenv
 
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
-API = f"http://localhost:{os.getenv('API_PORT', '8000')}"
+API = st.secrets.get("API_URL", os.getenv("API_URL", "http://localhost:8000"))
 st.set_page_config(page_title="CORD-19 Research Explorer", layout="wide")
 
 

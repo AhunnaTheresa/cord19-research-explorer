@@ -91,10 +91,17 @@ MONGO_DB = os.getenv("MONGO_DB", "cord19")
 
 
 # Neo4j
-# Currently configured for local development.
-# Railway connection settings will be handled separately.
-NEO4J_URL = f"bolt://localhost:{os.getenv('NEO4J_BOLT_PORT', '7687')}"
-NEO4J_AUTH = ("neo4j", _need("NEO4J_PASSWORD"))
+# Railway uses the existing Neo4j AuraDB instance.
+# Local development falls back to localhost.
+NEO4J_URL = os.getenv(
+    "NEO4J_URI",
+    f"bolt://localhost:{os.getenv('NEO4J_BOLT_PORT', '7687')}"
+)
+
+NEO4J_AUTH = (
+    os.getenv("NEO4J_USERNAME", "neo4j"),
+    _need("NEO4J_PASSWORD")
+)
 
 
 # API
